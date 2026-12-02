@@ -17,10 +17,10 @@
 
 // Crea y configura la conexion con la base de datos
 function conectarBaseDatos(
-    string $ServidorBaseDatos = "localhost",
-    string $UsuarioBaseDatos = "root",
-    string $ContrasenaBaseDatos = "",
-    string $NombreBaseDatos = "bdsaludmental"
+    string $ServidorBaseDatos = "fdb1029.awardspace.net",
+    string $UsuarioBaseDatos = "4794857_pruebadb",
+    string $ContrasenaBaseDatos = "Imtuxkart10",
+    string $NombreBaseDatos = "4794857_pruebadb"
 ): mysqli {
     // Activa el reporte estricto de errores en mysqli
     mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
